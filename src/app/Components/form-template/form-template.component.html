@@ -1,0 +1,27 @@
+
+<form [formGroup]="formTemp" class="parent" (ngSubmit)="onSubmit()">
+    <mat-label>ID</mat-label>
+  <input matInput type="text" formControlName = "id" ><br>
+     <mat-label>Name</mat-label>
+  <input matInput type="textArea" formControlName = "name" ><br>
+     <mat-label>Description</mat-label>
+  <input matInput type="text" formControlName = "description" >
+
+  <div *ngFor="let field of formData?.fields">
+
+   <div *ngIf="field.type == 'text'">
+      <mat-label>{{field.label}}</mat-label>
+      <input matInput type="text" [formControlName] = "field.name" >
+   </div>
+
+
+  </div>
+ 
+
+<button mat-raised-button color="primary" type="submit">Submit</button>
+</form>
+
+<div *ngIf="isFormSubmitted" class="mt-4">
+  <h2>Form Submitted Data</h2>
+<pre>{{ formTemp.value | json }}</pre>
+</div>

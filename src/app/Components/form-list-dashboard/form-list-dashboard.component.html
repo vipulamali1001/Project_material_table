@@ -1,0 +1,27 @@
+<div class="parent">
+<div class="nav" class="navbar">
+<button class="app" mat-raised-button color="primary">Form Template App</button>
+
+<button class="logout" mat-raised-button color="primary" (click)="logout()">Logout</button>
+<button class="logout" mat-raised-button color="primary" (click)="onCreateNewForm()">Create New Form</button>
+
+</div>
+<div class="card-container">
+<mat-card class="example-card" *ngFor="let form of formList" (click)="onselectCard(form.id)">
+  <mat-card-header>
+    <mat-card-title>{{form.name}}</mat-card-title>
+  </mat-card-header>
+  <mat-card-content style="min-height: 60%;">
+    <p style=" white-space: normal;
+  overflow-wrap: break-word;">
+      {{form.description}}
+    </p>
+  </mat-card-content>
+
+</mat-card>
+
+
+</div>
+
+
+</div>

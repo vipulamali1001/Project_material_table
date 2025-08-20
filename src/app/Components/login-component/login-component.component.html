@@ -1,0 +1,27 @@
+<div class="login-container">
+      <mat-card class="login-card">
+        <mat-card-header>
+          <mat-card-title>Dynamic Form Builder</mat-card-title>
+          <mat-card-subtitle>Please select your role to continue</mat-card-subtitle>
+        </mat-card-header>
+        
+        <mat-card-content>
+          <div class="role-buttons">
+            <button mat-raised-button color="primary" 
+                    (click)="login('admin')" 
+                    class="role-button">
+ <mat-icon>admin_panel_settings</mat-icon>
+              Login as Admin
+            </button>
+            
+            <button mat-raised-button color="accent" 
+                    (click)="login('user')" 
+                    class="role-button">
+              <mat-icon>person</mat-icon>
+              Login as User
+            </button>
+          </div>
+          
+        </mat-card-content>
+      </mat-card>
+    </div>

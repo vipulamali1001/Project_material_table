@@ -1,0 +1,59 @@
+.navbar{
+    height: 10vh;
+    width: 100%;
+    background-color: #3f51b5
+    
+   
+ 
+}
+.card-container{
+    display: flex;
+    flex-wrap:wrap;
+   gap: 60px;
+   padding: 20px;
+   justify-content: center;
+
+}
+
+.card{
+    margin-top: 20px;
+    height: 100px;
+    width: 100px;
+    background-color: aqua;
+     
+}
+
+.example-card {
+  max-width: 400px;
+  position: relative;
+  max-width: 200px;
+  min-width: 200px
+}
+.example-card:hover{
+  box-shadow: 0 0 0 3px blue;
+
+}
+
+.footer{
+    
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+    height: 15%;
+    background-color: aqua;
+    border-radius: 20px 20px 5px 5px;
+}
+
+.logout{
+  float: right;
+  width: 200px;
+  height: 10vh;
+  border: 1px solid white;
+}
+
+.app{
+   float: left;
+  width: 200px;
+  height: 10vh;
+  border: 1px solid white;
+}

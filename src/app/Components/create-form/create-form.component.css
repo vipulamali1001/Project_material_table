@@ -1,0 +1,33 @@
+.form-temp {
+    width: 70%;
+
+    margin-left: 10%;
+    margin-right: 10%;
+    padding-top: 30px;
+}
+
+.form-fields {
+    width: 30%;
+    height: 100Vh;
+    background-color: red;
+}
+
+.main {
+    display: flex;
+}
+
+input {
+    width: 100%;
+    height: 30px;
+}
+
+button {
+    width: 300px;
+    margin-top: 20px;
+    margin-left: calc(50% - 150px)
+}
+
+.field-button{
+    position: relative;
+width: 100%;
+}

@@ -1,0 +1,27 @@
+<h1 mat-dialog-title>Configure Fields</h1>
+<div mat-dialog-content>
+
+  <!-- <mat-form-field appearance="fill">
+    <mat-label>Name</mat-label>
+    <input matInput [(ngModel)]="data.name">
+  </mat-form-field>
+
+   <mat-form-field appearance="fill">
+    <mat-label>Name</mat-label>
+    <input type="text" matInput [(ngModel)]="data.animal">
+  </mat-form-field> -->
+
+<mat-label>ID</mat-label><br>
+  <input matInput type="text" [(ngModel)] = "data.id"><br>
+     <mat-label>Name</mat-label>
+  <input matInput type="text" [(ngModel)] = "data.name" ><br>
+       <mat-label>Label</mat-label>
+  <input matInput type="text" [(ngModel)] = "data.label" ><br>
+       <mat-label>Required</mat-label>
+  <input matInput type="text" [(ngModel)] = "data.required" ><br>
+
+</div>  
+<div mat-dialog-actions>
+  <button mat-button (click)="onNoClick()">No Thanks</button>
+  <button mat-button [mat-dialog-close]="data" cdkFocusInitial>Ok</button>
+</div>

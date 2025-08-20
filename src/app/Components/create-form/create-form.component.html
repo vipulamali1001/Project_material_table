@@ -1,0 +1,37 @@
+<div class="main">
+<div class="form-temp">
+    
+<form [formGroup]="formTemp" class="parent" (ngSubmit)="onSubmit()">
+    <mat-label>ID</mat-label>
+  <input matInput type="text" formControlName = "id" ><br>
+     <mat-label>Name</mat-label>
+  <input matInput type="textArea" formControlName = "name" ><br>
+     <mat-label>Description</mat-label>
+  <input matInput type="text" formControlName = "description" >
+
+  <div *ngFor="let field of fields">
+
+   <div *ngIf="field.type == 'text'">
+      <mat-label>{{field.label}}</mat-label>
+      <input matInput type="text" [formControlName] = "field.name" >
+   </div>
+
+
+  </div>
+ 
+
+<button mat-raised-button color="primary" type="submit">Submit</button>
+</form>
+
+
+
+</div>
+<div class="form-fields">
+    <h2>Add your form fields</h2>
+<button class="field-button" mat-raised-button color="primary" (click)="openDialog('input')">Add Input</button>
+  
+</div>
+
+</div>
+
+
